@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>US Weather Alerts</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        #alert-list li { margin-bottom: 5px; }
+        #error-message { color: red; margin-top: 10px; display: none; }
+    </style>
+</head>
+<body>
+    <h1>US Weather Alerts</h1>
+    <label for="state-input">Enter US State Abbreviation (e.g., NY): </label>
+    <input type="text" id="state-input" maxlength="2">
+    <button id="fetch-btn">Get Alerts</button>
+
+    <div id="summary"></div>
+    <ul id="alert-list"></ul>
+    <div id="error-message"></div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
